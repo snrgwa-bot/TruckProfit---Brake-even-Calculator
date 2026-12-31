@@ -30,8 +30,10 @@
 .faq-a p{color:var(--text-2);font-size:15.5px;padding-bottom:22px}
 .faq-a a{color:var(--accent);text-decoration:none}
 </style>
+<link rel="stylesheet" href="a11y.css">
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to main content</a>
 <nav class="nav">
   <div class="container nav-inner">
     <a class="brand" href="index.html"><span class="brand-mark">T</span>TruckProfit</a>
@@ -52,7 +54,7 @@
   </div>
 </header>
 
-<main class="container" style="padding-bottom:40px">
+<main class="container" style="padding-bottom:40px" id="main" tabindex="-1">
   <div class="support-cards">
     <div class="card reveal"><div class="card-icon">📧</div><h3>Email support</h3>
       <p>A question, a bug, or a feature you need on the road? Write to us — we read every message and usually reply within a day or two.</p>

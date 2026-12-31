@@ -14,8 +14,10 @@
 .page-head::before{content:'';position:absolute;inset:0;pointer-events:none;
   background:radial-gradient(ellipse 60% 70% at 50% 10%,rgba(59,240,140,.09),transparent 65%)}
 </style>
+<link rel="stylesheet" href="a11y.css">
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to main content</a>
 <nav class="nav">
   <div class="container nav-inner">
     <a class="brand" href="index.html"><span class="brand-mark">T</span>TruckProfit</a>
@@ -37,7 +39,7 @@
   </div>
 </header>
 
-<main class="container">
+<main class="container" id="main" tabindex="-1">
 <div class="doc">
 
 <h2>1. Acceptance</h2>
